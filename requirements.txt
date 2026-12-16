@@ -1,0 +1,22 @@
+# CPU-only PyTorch wheels (much smaller than the default CUDA build)
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Touchpad / keyboard input and the uinput virtual device
+evdev>=1.9
+
+# Data handling and recording
+numpy>=2.0
+pandas>=2.2
+pyarrow>=17.0          # Parquet files for recorded sessions
+
+# Model
+torch>=2.5
+
+# Training utilities and metrics (splits, confusion matrix, PR curves)
+scikit-learn>=1.5
+
+# Evaluation graphs
+matplotlib>=3.9
+
+# Live visualizer window
+pygame-ce>=2.5
